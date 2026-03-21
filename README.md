@@ -32,7 +32,7 @@
       </ul>
     </td>
     <td align="center" width="45%" style="border: none;">
-      <!-- 🧑‍💻 Cool animated Dev GIF -->
+      <!-- 🧑💻 Cool animated Dev GIF -->
       <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW5yMmIyOXd2ZGV1ZG02ODlqbHFjMXAwdjZ0NWhnYXpxaGkxNGpmMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NHvv0Bo3oGq1eTBDd1/giphy.gif" alt="Animated Dev GIF" width="300" style="border-radius: 15px;"/>
     </td>
   </tr>
@@ -55,12 +55,10 @@
 </div>
 
 ---
+
 <div align="center">
   <h2>🏆 GitHub Trophies & Analytics</h2>
-  
- 
-  
-  <br><br>
+  <br>
 
   <!-- 📊 Animated Stats & Streak -->
   <p align="center">
@@ -69,17 +67,19 @@
   </p>
 </div>
 
-
 ---
 
 <div align="center">
-  <h2>🐍 Snake Animation (Demo)</h2>
-  <p><i>A fun way to show your daily contributions! (See instructions below to enable yours)</i></p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-  </picture>
+  <h2>📈 Live GitHub Activity</h2>
+  <p><i>My continuous coding pulse!</i></p>
+  <!-- Beautiful Neon Activity Graph that works automatically -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yaassshhhhh&bg_color=0d1117&color=00F0FF&line=00F0FF&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<!-- 🎮 Retro Game Animation -->
+<div align="center">
+  <br>
+  <img src="https://media.giphy.com/media/13aSSyJaI5NkTm/giphy.gif" alt="Pacman Retro Game" width="350"/>
 </div>
 
 <!-- 🌊 Animated Waving Footer -->
