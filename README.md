@@ -1,25 +1,91 @@
-<h1 align="center">Hi 😃, I'm Yash Mahajan.</h1>
- 
-<img align="right" alt="coding" width ="400" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW5yMmIyOXd2ZGV1ZG02ODlqbHFjMXAwdjZ0NWhnYXpxaGkxNGpmMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NHvv0Bo3oGq1eTBDd1/giphy.gif">
+<!-- 🌊 Animated Waving Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Welcome%20to%20My%20Profile!&fontSize=60&animation=twinkling&fontAlignY=35&desc=YASh%20MAHAJAN%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=55&descSize=20&fontColor=ffffff" width="100%"/>
+</div>
 
-- 🔭 I’m currently working on **next-gen healthcare platform that enables world wide doctor appointment booking in just few clicks !**
- 
-- 🌱 I’m currently learning ** DSA , Full Stack.**   
-
-- 👯 I’m looking to collaborate on **Full Stack Projects.**    
-
-- 🤝 I’m looking for help with **Innovative Idea .**
- 
-- 💬 Ask me about **C++,DSA ,Full Stack &  Cloud,etc .**
-
-- 📫 How to reach me **mahajanyash2054@gmail.com** 
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yash mahajan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yash mahajan" height="30" width="40" /></a>
-<a href="https://instagram.com/yassshhhh______" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yassshhhh______" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/Samanvay_41/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yash mahajan" height="30" width="40" /></a>
+<!-- ✨ Animated Social Badges -->
+<p align="center">
+  <a href="https://linkedin.com/in/yash-mahajan"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge"></a>
+  <a href="https://instagram.com/yassshhhh______"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge"></a>
+  <a href="https://leetcode.com/u/Samanvay_41/"><img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=LeetCode&logoColor=white&style=for-the-badge"></a>
+  <a href="mailto:mahajanyash2054@gmail.com"><img src="https://img.shields.io/badge/Email-%23D14836.svg?logo=Gmail&logoColor=white&style=for-the-badge"></a>
 </p>
 
-<h3 align="left">Languages and Tools:  </h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<!-- 🖱️ Animated Typing Text -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=800&lines=%E2%80%8D%F0%9F%92%BB+Full-Stack+Developer+%7C+DSA+%26+Cloud+Enthusiast;%F0%9F%9A%80+Working+on+a+global+Next-Gen+Healthcare+Platform;%E2%9C%A8+Looking+to+collaborate+on+innovative+Ideas;%E2%9A%A1+Passionate+about+C%2B%2B,+Scalability+%26+Architecture" alt="Typing SVG" />
+</div>
+
+<br>
+
+<table align="center" style="border: none; background: transparent; width:100%;">
+  <tr style="border: none; background: transparent;">
+    <td align="left" width="55%" style="border: none;">
+      <h2>🚀 About Me</h2>
+      <p>A passionate developer committed to building impactful software.</p>
+      <ul>
+        <li>🔭 <b>Currently Building:</b> A game-changing <i>healthcare platform</i> for global doctor appointments!</li>
+        <li>🌱 <b>Learning Path:</b> Deep diving into <i>DSA</i> and mastering modern <i>Full-Stack</i> tech.</li>
+        <li>👯 <b>Collaboration:</b> Open to working together on cool <i>Full-Stack Projects</i>.</li>
+        <li>🤝 <b>Brainstorming:</b> Looking for help to scale <i>Innovative Ideas</i>.</li>
+        <li>💬 <b>Let's Talk About:</b> C++, DSA, Full-Stack Development, Cloud Architecture.</li>
+      </ul>
+    </td>
+    <td align="center" width="45%" style="border: none;">
+      <!-- 🧑‍💻 Cool animated Dev GIF -->
+      <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW5yMmIyOXd2ZGV1ZG02ODlqbHFjMXAwdjZ0NWhnYXpxaGkxNGpmMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NHvv0Bo3oGq1eTBDd1/giphy.gif" alt="Animated Dev GIF" width="300" style="border-radius: 15px;"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+  <h2>🔥 Toolbelt & Tech Stack</h2>
+  <!-- 🎨 SkilIcons.dev animated icons -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,c,java,js,ts,php,html,css&perline=8" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=react,nextjs,nuxtjs,redux,bootstrap,tailwind,nodejs,express&perline=8" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,docker,kubernetes,linux,hadoop&perline=7" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,pytorch,tensorflow,opencv,git,postman,figma&perline=9" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <h2>🏆 GitHub Trophies & Analytics</h2>
+  
+  <!-- 🥇 Animated Trophies -->
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
+  </a>
+  
+  <br><br>
+
+  <!-- 📊 Animated Stats & Streak -->
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  </p>
+</div>
+
+---
+
+<div align="center">
+  <h2>🐍 Snake Animation (Demo)</h2>
+  <p><i>A fun way to show your daily contributions! (See instructions below to enable yours)</i></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+<!-- 🌊 Animated Waving Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" width="100%"/>
+</div>
