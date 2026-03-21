@@ -57,7 +57,7 @@
 ---
 
 <div align="center">
-  <h2>🏆 GitHub Trophies & Analytics</h2>
+  <h2>🏆 GitHub Analytics</h2>
   <br>
 
   <!-- 📊 Animated Stats & Streak -->
@@ -76,10 +76,17 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=yaassshhhhh&bg_color=0d1117&color=00F0FF&line=00F0FF&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
-<!-- 🎮 Retro Game Animation -->
+---
+
+<!-- 🐍 Animated Snake Grid -->
 <div align="center">
-  <br>
-  <img src="https://media.giphy.com/media/13aSSyJaI5NkTm/giphy.gif" alt="Pacman Retro Game" width="350"/>
+  <h2>🐍 Snake Animation</h2>
+  <p><i>A fun way to show my daily contributions!</i></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
+  </picture>
 </div>
 
 <!-- 🌊 Animated Waving Footer -->
