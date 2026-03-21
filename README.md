@@ -1,6 +1,6 @@
 <!-- 🌊 Animated Waving Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Welcome%20to%20My%20Profile!&fontSize=60&animation=twinkling&fontAlignY=35&desc=YASh%20MAHAJAN%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=55&descSize=20&fontColor=ffffff" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Welcome%20to%20My%20Profile!&fontSize=60&animation=twinkling&fontAlignY=35&desc=YASH%20MAHAJAN%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=55&descSize=20&fontColor=ffffff" width="100%"/>
 </div>
 
 <!-- ✨ Animated Social Badges -->
