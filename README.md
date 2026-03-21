@@ -55,26 +55,23 @@
 </div>
 
 ---
-
 <div align="center">
   <h2>🏆 GitHub Trophies & Analytics</h2>
   
   <!-- 🥇 Animated Trophies -->
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=yaassshhhhh
-&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=yaassshhhhh&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
   </a>
   
   <br><br>
 
   <!-- 📊 Animated Stats & Streak -->
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=yaassshhhhh
-&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaassshhhhh
-&theme=radical&hide_border=true&background=0d1117" alt="GitHub Streak" />
+    <img src="https://github-readme-stats.vercel.app/api?username=yaassshhhhh&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaassshhhhh&theme=radical&hide_border=true&background=0d1117" alt="GitHub Streak" />
   </p>
 </div>
+
 
 ---
 
