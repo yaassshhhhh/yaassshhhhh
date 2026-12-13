@@ -210,11 +210,6 @@ I engineer **cloud-native applications and automated infrastructure**, turning c
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yaassshhhhh&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=yaassshhhhh&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE">
 </picture>
-<br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/output/github-snake.svg" width="100%">
-</picture>
 </div>
 
 <!-- 🌊 Cloud Wave Footer -->
