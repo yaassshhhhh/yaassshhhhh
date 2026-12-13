@@ -113,6 +113,11 @@ I engineer **cloud-native applications and automated infrastructure**, turning c
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/k8s-cluster-dark.svg">
+  <img alt="Kubernetes Autoscaler and Multi-Region Cloud Mesh: active pods and multi-region failover." src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/k8s-cluster-light.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/divider-dark.svg">
   <img alt="" src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/divider-light.svg" width="100%">
 </picture>
@@ -140,6 +145,12 @@ I engineer **cloud-native applications and automated infrastructure**, turning c
 
 <div align="center">
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="34" alt=""/> Cloud &amp; Engineering Toolbelt</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/cloud-radar-dark.svg">
+  <img alt="Animated Cloud Radar and Tech Constellation: Google Cloud, AWS Certified, Kubernetes, Terraform IaC, Docker, Linux, and GitHub Actions." src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/cloud-radar-light.svg" width="100%">
+</picture>
+<br><br>
 
 <p><b>☁️ Cloud Platforms &amp; Services</b></p>
 <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>

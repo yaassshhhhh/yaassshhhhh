@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="175" viewBox="0 0 840 175" role="img" aria-label="Animated Kubernetes Auto-Scaling Pod Grid and Multi-Region Cloud Mesh.">
+<style>
+.pod{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.flow{stroke-dasharray:5 6;animation:dash 1.1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+.wave{stroke-dasharray:260;animation:wv 3s linear infinite}
+@keyframes wv{0%{stroke-dashoffset:260}100%{stroke-dashoffset:-260}}
+@media (prefers-reduced-motion:reduce){.pod,.flow,.wave{animation:none}}
+</style>
+<defs>
+<filter id="g" x="-30%" y="-30%" width="160%" height="160%">
+  <feGaussianBlur stdDeviation="2.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect x=".5" y=".5" width="839" height="174" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="22" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8b949e" letter-spacing="1">KUBERNETES AUTOSCALER &amp; MULTI-REGION MESH · HEALTHY</text>
+
+<!-- Left: Live Traffic Load Wave -->
+<rect x="20" y="42" width="230" height="114" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="34" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#8b949e">INGRESS TRAFFIC</text>
+<text x="34" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" fill="#38bdf8">Auto-Scaled</text>
+<polyline fill="none" stroke="#30363d" stroke-width="2" points="34,136 62,124 88,130 116,104 144,118 172,96 200,110 232,94"/>
+<polyline class="wave" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" points="34,136 62,124 88,130 116,104 144,118 172,96 200,110 232,94" filter="url(#g)"/>
+
+<!-- Middle: 6 Animated K8s Pods -->
+<rect x="266" y="42" width="320" height="114" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="280" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#8b949e">ACTIVE K8S PODS (6/6 READY)</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+  <rect class="pod" x="280" y="74" width="88" height="32" rx="7" fill="#0f2a17" stroke="#3fb950" style="animation-delay:0s"/>
+  <text x="324" y="94" fill="#7ee787">POD-01 ●</text>
+
+  <rect class="pod" x="382" y="74" width="88" height="32" rx="7" fill="#0f2a17" stroke="#3fb950" style="animation-delay:.35s"/>
+  <text x="426" y="94" fill="#7ee787">POD-02 ●</text>
+
+  <rect class="pod" x="484" y="74" width="88" height="32" rx="7" fill="#0c2240" stroke="#38bdf8" style="animation-delay:.7s"/>
+  <text x="528" y="94" fill="#7dd3fc">POD-03 ●</text>
+
+  <rect class="pod" x="280" y="114" width="88" height="32" rx="7" fill="#0c2240" stroke="#38bdf8" style="animation-delay:1.05s"/>
+  <text x="324" y="134" fill="#7dd3fc">POD-04 ●</text>
+
+  <rect class="pod" x="382" y="114" width="88" height="32" rx="7" fill="#0f2a17" stroke="#3fb950" style="animation-delay:1.4s"/>
+  <text x="426" y="134" fill="#7ee787">POD-05 ●</text>
+
+  <rect class="pod" x="484" y="114" width="88" height="32" rx="7" fill="#251a3d" stroke="#a371f7" style="animation-delay:1.75s"/>
+  <text x="528" y="134" fill="#d2a8ff">POD-06 ●</text>
+</g>
+
+<!-- Right: Multi-Region Sync -->
+<rect x="602" y="42" width="218" height="114" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="616" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#8b949e">REGION FAILOVER</text>
+<path id="reg" d="M 632 90 L 790 90 L 711 136 Z" fill="none" stroke="#38bdf8" stroke-opacity=".55" stroke-width="1.4" class="flow"/>
+<circle r="3.5" fill="#3fb950" filter="url(#g)"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#reg"/></animateMotion></circle>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">
+  <rect x="614" y="76" width="76" height="22" rx="6" fill="#0d1117" stroke="#38bdf8"/>
+  <text x="652" y="91" text-anchor="middle" fill="#7dd3fc">ap-south</text>
+  <rect x="734" y="76" width="76" height="22" rx="6" fill="#0d1117" stroke="#f59e0b"/>
+  <text x="772" y="91" text-anchor="middle" fill="#fcd34d">us-east</text>
+  <rect x="673" y="124" width="76" height="22" rx="6" fill="#0d1117" stroke="#3fb950"/>
+  <text x="711" y="139" text-anchor="middle" fill="#7ee787">eu-west</text>
+</g>
+</svg>
