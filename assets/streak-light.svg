@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="195" viewBox="0 0 840 195" role="img" aria-label="GitHub Activity Stats: 2,509 Total Contributions, 347 Day Current Streak (Jan 1 - Dec 13, 2026), 347 Day Longest Streak.">
+<style>
+.rot{transform-box:fill-box;transform-origin:center;animation:sp 10s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.fl{transform-box:fill-box;transform-origin:50% 90%;animation:fl 1.8s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:scale(1)}50%{transform:scale(1.12) translateY(-1px)}}
+.dot{animation:p 1.5s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.rot,.fl,.dot{animation:none}}
+</style>
+<defs>
+<linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0969da"/>
+  <stop offset=".5" stop-color="#1a7f37"/>
+  <stop offset="1" stop-color="#8250df"/>
+</linearGradient>
+</defs>
+
+<rect x=".5" y=".5" width="839" height="194" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<line x1="280" y1="28" x2="280" y2="167" stroke="#d0d7de"/>
+<line x1="560" y1="28" x2="560" y2="167" stroke="#d0d7de"/>
+
+<g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+  <text x="140" y="76" font-size="34" font-weight="800" fill="#1f2328">2,509</text>
+  <text x="140" y="108" font-size="14" font-weight="700" fill="#0969da">Total Contributions</text>
+  <text x="140" y="134" font-size="12" fill="#57606a">Sep 28, 2023 – Present</text>
+  <circle class="dot" cx="84" cy="154" r="3.5" fill="#1a7f37"/>
+  <text x="146" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#116329">2026: 2,342 commits</text>
+</g>
+
+<g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+  <circle cx="420" cy="76" r="44" fill="#f6f8fa" stroke="url(#ringGrad)" stroke-width="4"/>
+  <circle class="rot" cx="420" cy="76" r="51" fill="none" stroke="#0969da" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <path class="fl" d="M420 20c2 5 6 7 6 12 0 4-3 7-6 7s-6-3-6-7c0-2 1-4 2-6 1 2 2 2 3 1 0-3 1-5 1-7z" fill="#0969da"/>
+  <text x="420" y="86" font-size="30" font-weight="800" fill="#1f2328">371</text>
+  <text x="420" y="146" font-size="14.5" font-weight="800" fill="#0969da">Current Streak</text>
+  <text x="420" y="168" font-size="12" fill="#57606a">Dec 8, 2025 – Dec 13, 2026</text>
+</g>
+
+<g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+  <text x="700" y="76" font-size="34" font-weight="800" fill="#1f2328">371</text>
+  <text x="700" y="108" font-size="14" font-weight="700" fill="#1a7f37">Longest Streak</text>
+  <text x="700" y="134" font-size="12" fill="#57606a">Dec 8, 2025 – Dec 13, 2026</text>
+  <text x="700" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#0550ae">371 days unbroken</text>
+</g>
+</svg>

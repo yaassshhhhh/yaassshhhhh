@@ -186,7 +186,10 @@ I engineer **cloud-native applications and automated infrastructure**, turning c
 <h3>🕒 Recently pushed</h3>
 <!-- recent_pushes starts -->
 
-- [Arcade-Points-Calculator](https://github.com/yaassshhhhh/Arcade-Points-Calculator) — Google Cloud Arcade Points Calculator, facilitator tracker &amp; leaderboard
+- [Medinexus-Ai](https://github.com/yaassshhhhh/Medinexus-Ai) — Virtual Doctor Appointement System · 2026-01-22
+- [Java-DSA](https://github.com/yaassshhhhh/Java-DSA) — This repository provides a comprehensive set of Java pattern programs that help… · 2026-01-20
+- [Hand-Written-Digit-Prediction---Classification-Analysis](https://github.com/yaassshhhhh/Hand-Written-Digit-Prediction---Classification-Analysis) — This repository contains a comprehensive project focused on handwritten digit… · 2026-01-07
+- [Mini-Project-Slidebar](https://github.com/yaassshhhhh/Mini-Project-Slidebar) — This is a fun and accessible project for everyone, especially newcomers to open… · 2025-12-04
 
 <!-- recent_pushes ends -->
 
@@ -207,8 +210,8 @@ I engineer **cloud-native applications and automated infrastructure**, turning c
 <div align="center">
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> GitHub activity</h2>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=yaassshhhhh&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=yaassshhhhh&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A&stroke=D0D7DE">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/streak-dark.svg">
+  <img alt="GitHub streak: 2,509 total contributions, 371 day current streak (Dec 8, 2025 - Dec 13, 2026)" src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/streak-light.svg" width="100%">
 </picture>
 </div>
 
