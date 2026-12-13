@@ -108,11 +108,22 @@ I engineer **cloud-native applications and automated infrastructure**, turning c
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/deploy-pipeline-dark.svg">
+  <img alt="Animated CI/CD deployment pipeline: Git Push to Docker Build, Terraform Apply, Kubernetes Rollout, and Live on GCP and AWS." src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/deploy-pipeline-light.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/divider-dark.svg">
   <img alt="" src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/divider-light.svg" width="100%">
 </picture>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="34" alt=""/> Milestones, Credentials &amp; Featured Work</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/cloud-metrics-dark.svg">
+  <img alt="Cloud Telemetry Console: 4x Hackathon Winner, 3x Google Cloud Arcade Facilitator, GDG Lead, AWS Cloud Certified." src="https://raw.githubusercontent.com/yaassshhhhh/yaassshhhhh/main/assets/cloud-metrics-light.svg" width="100%">
+</picture>
+<br><br>
 
 | Category | Milestone / Project | Highlights |
 |:--|:--|:--|

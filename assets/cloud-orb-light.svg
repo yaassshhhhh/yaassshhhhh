@@ -1,42 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-label="Animated multi-cloud cluster orb: GCP and AWS active">
 <style>
 .ring{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
-@keyframes ripple{0%{transform:scale(.55);opacity:.85}100%{transform:scale(1.65);opacity:0}}
+@keyframes ripple{0%{transform:scale(.55);opacity:.85}100%{transform:scale(1.7);opacity:0}}
 .core{transform-box:fill-box;transform-origin:center;animation:breathe 2.6s ease-in-out infinite}
-@keyframes breathe{0%,100%{transform:scale(.95)}50%{transform:scale(1.04)}}
-.orbit{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
+@keyframes breathe{0%,100%{transform:scale(.95)}50%{transform:scale(1.05)}}
+.orbit1{transform-box:fill-box;transform-origin:center;animation:spin 12s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.orbit2{transform-box:fill-box;transform-origin:center;animation:spin2 9s linear infinite}
+@keyframes spin2{to{transform:rotate(-360deg)}}
 .l1{animation:swapA 6s steps(1) infinite}
 .l2{animation:swapB 6s steps(1) infinite}
 @keyframes swapA{0%{opacity:1}50%{opacity:0}}
 @keyframes swapB{0%{opacity:0}50%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.ring,.core,.orbit,.l1,.l2{animation:none}}
+@media (prefers-reduced-motion:reduce){.ring,.core,.orbit1,.orbit2,.l1,.l2{animation:none}}
 </style>
 <defs>
 <radialGradient id="g" cx="40%" cy="35%" r="70%">
   <stop offset="0" stop-color="#38bdf8"/>
-  <stop offset=".6" stop-color="#0969da"/>
+  <stop offset=".55" stop-color="#0969da"/>
   <stop offset="1" stop-color="#1a7f37"/>
 </radialGradient>
 </defs>
+
 <circle class="ring" cx="210" cy="138" r="70" fill="none" stroke="#0969da" stroke-width="2" style="animation-delay:0.0s"/>
-<circle class="ring" cx="210" cy="138" r="70" fill="none" stroke="#0969da" stroke-width="2" style="animation-delay:1.0s"/>
+<circle class="ring" cx="210" cy="138" r="70" fill="none" stroke="#8250df" stroke-width="2" style="animation-delay:1.0s"/>
 <circle class="ring" cx="210" cy="138" r="70" fill="none" stroke="#1a7f37" stroke-width="2" style="animation-delay:2.0s"/>
 
-<g class="orbit">
-  <circle cx="210" cy="138" r="94" fill="none" stroke="#0969da" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="5 7"/>
-  <circle cx="210" cy="44" r="6" fill="#0969da"/>
-  <circle cx="291" cy="185" r="6" fill="#bf8700"/>
-  <circle cx="129" cy="185" r="6" fill="#1a7f37"/>
+<g class="orbit1">
+  <circle cx="210" cy="138" r="102" fill="none" stroke="#0969da" stroke-opacity=".3" stroke-width="1.2" stroke-dasharray="5 7"/>
+  <circle cx="210" cy="36" r="6" fill="#0969da"/>
+  <circle cx="298" cy="189" r="6" fill="#bf8700"/>
+  <circle cx="122" cy="189" r="6" fill="#1a7f37"/>
 </g>
 
-<circle class="core" cx="210" cy="138" r="64" fill="url(#g)"/>
+<g class="orbit2">
+  <circle cx="210" cy="138" r="80" fill="none" stroke="#8250df" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 6"/>
+  <circle cx="290" cy="138" r="4.5" fill="#8250df"/>
+  <circle cx="130" cy="138" r="4.5" fill="#0969da"/>
+</g>
+
+<circle class="core" cx="210" cy="138" r="60" fill="url(#g)"/>
 <g class="core">
-  <path d="M180 154h60c9.5 0 17-7.2 17-16.5 0-8.6-6.5-15.6-15-16.4-2.8-12.5-13.8-21.6-27-21.6-11.5 0-21.6 7-25.6 17.2-1.8-.5-3.6-.7-5.4-.7-10.5 0-19 8.5-19 19s8.5 19 15 19z" fill="#ffffff" fill-opacity=".95"/>
-  <text x="210" y="142" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#0969da">CLOUD</text>
+  <path d="M180 153h60c9.5 0 17-7.2 17-16.5 0-8.6-6.5-15.6-15-16.4-2.8-12.5-13.8-21.6-27-21.6-11.5 0-21.6 7-25.6 17.2-1.8-.5-3.6-.7-5.4-.7-10.5 0-19 8.5-19 19s8.5 19 15 19z" fill="#ffffff" fill-opacity=".95"/>
+  <text x="210" y="142" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="800" fill="#0969da">CLOUD</text>
 </g>
 
-<text class="l1" x="210" y="262" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#0969da">● multi-cloud · GCP + AWS active</text>
-<text class="l2" x="210" y="262" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#1a7f37">● clusters healthy · CI/CD synced</text>
-<text x="210" y="290" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#57606a">Code → Container → Cloud, automated</text>
+<text class="l1" x="210" y="268" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#0969da">● multi-cloud · GCP + AWS active</text>
+<text class="l2" x="210" y="268" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#1a7f37">● clusters healthy · CI/CD synced</text>
+<text x="210" y="294" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#57606a">Code → Container → Cloud, automated</text>
 </svg>

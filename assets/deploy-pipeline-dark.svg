@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="135" viewBox="0 0 840 135" role="img" aria-label="Animated CI/CD Deployment Pipeline: git push, Docker Build, Terraform Plan, Kubernetes Rollout, Live on Cloud.">
+<style>
+.flow{stroke-dasharray:6 6;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-24}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pl 1.8s ease-in-out infinite}
+@keyframes pl{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.7}}
+.sweep{animation:sw 3.6s ease-in-out infinite}
+@keyframes sw{0%{transform:translateX(-120px)}100%{transform:translateX(860px)}}
+@media (prefers-reduced-motion:reduce){.flow,.pulse,.sweep{animation:none}}
+</style>
+<defs>
+<linearGradient id="beam" x1="0" x2="1">
+  <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#38bdf8" stop-opacity=".16"/>
+  <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip"><rect x="0.5" y="0.5" width="839" height="134" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect x="0.5" y="0.5" width="839" height="134" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect class="sweep" y="0" width="120" height="135" fill="url(#beam)"/>
+  <text x="24" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#8b949e" letter-spacing="1">CI/CD RELEASE PIPELINE · ZERO-DOWNTIME AUTOMATED DEPLOY</text>
+
+  <path id="pipe" d="M 94 74 L 746 74" fill="none" stroke="#38bdf8" stroke-width="2" class="flow"/>
+  <circle r="4" fill="#3fb950"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#pipe"/></animateMotion></circle>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
+    <rect x="24" y="50" width="132" height="48" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="90" y="71" font-size="11.5" font-weight="700" fill="#e6edf3">1. GIT PUSH</text>
+    <text x="90" y="87" font-size="10" fill="#7dd3fc">main branch</text>
+
+    <rect x="188" y="50" width="132" height="48" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.4"/>
+    <text x="254" y="71" font-size="11.5" font-weight="700" fill="#e6edf3">2. DOCKER</text>
+    <text x="254" y="87" font-size="10" fill="#79c0ff">multi-stage build</text>
+
+    <rect x="352" y="50" width="136" height="48" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.4"/>
+    <text x="420" y="71" font-size="11.5" font-weight="700" fill="#e6edf3">3. TERRAFORM</text>
+    <text x="420" y="87" font-size="10" fill="#d2a8ff">plan &amp; apply IaC</text>
+
+    <rect x="520" y="50" width="132" height="48" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="586" y="71" font-size="11.5" font-weight="700" fill="#e6edf3">4. K8S ROLL</text>
+    <text x="586" y="87" font-size="10" fill="#7dd3fc">health probes OK</text>
+
+    <rect x="684" y="50" width="132" height="48" rx="10" fill="#0f2a17" stroke="#3fb950" stroke-width="1.8"/>
+    <circle class="pulse" cx="702" cy="67" r="4" fill="#3fb950"/>
+    <text x="756" y="71" font-size="11.5" font-weight="700" fill="#7ee787">5. LIVE</text>
+    <text x="750" y="87" font-size="10" fill="#3fb950">GCP &amp; AWS prod</text>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="839" height="134" rx="14" fill="none" stroke="#30363d"/>
+</svg>
